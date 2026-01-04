@@ -1,0 +1,23 @@
+# Main Hydra Configuration
+
+defaults:
+  - train_unimodal: train_unimodal
+  - train_multimodal: train_multimodal
+  - evaluate: evaluate
+
+# Common parameters
+seed: 42
+data:
+  metadata_path: "data/metadata.csv"
+  batch_size: 4
+
+model:
+  num_classes: 1
+  learning_rate: 1e-4
+
+trainer:
+  max_epochs: 50
+
+mlflow:
+  experiment_name: "prostate_multimodal"
+  tracking_uri: "mlruns"
